@@ -9,6 +9,9 @@ hl.on("hyprland.start", function ()
     -- Data provider service
     hl.exec_cmd("elephant")
 
+    -- Run Foot server mode
+    hl.exec_cmd("foot --server")
+
     -- Start desktop shell
     hl.exec_cmd("quickshell")
 end)
