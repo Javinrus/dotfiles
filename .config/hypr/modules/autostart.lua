@@ -10,7 +10,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("elephant")
 
     -- Run Foot server mode
-    hl.exec_cmd("foot --server")
+    hl.exec_cmd("foot -s")
 
     -- Start desktop shell
     hl.exec_cmd("quickshell")
